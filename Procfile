@@ -1,0 +1,1 @@
+worker: python mexc_price_bot.py
